@@ -1,12 +1,8 @@
 <h1 align="center">Глеб</h1>
 
 <p align="center">
-  <a href="https://github.com/st0rmeed">
-    <img src="https://img.shields.io/badge/GitHub-st0rmeed-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub — st0rmeed" />
-  </a>
-  <a href="https://leetcode.com/u/st0rmeed/">
-    <img src="https://img.shields.io/badge/LeetCode-st0rmeed-181717?style=flat-square&amp;logo=leetcode&amp;logoColor=white" alt="LeetCode — st0rmeed" />
-  </a>
+  <a href="https://github.com/st0rmeed"><img src="https://img.shields.io/badge/GitHub-st0rmeed-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub — st0rmeed" /></a>
+  <a href="https://leetcode.com/u/st0rmeed/"><img src="https://img.shields.io/badge/LeetCode-st0rmeed-181717?style=flat-square&amp;logo=leetcode&amp;logoColor=white" alt="LeetCode — st0rmeed" /></a>
 </p>
 
 <p align="center">
@@ -42,6 +38,7 @@
 <p>
   <img src="https://img.shields.io/badge/Python-181717?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-181717?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
+  <img src="https://shields.io" alt="Bash" />
   <img src="https://img.shields.io/badge/C-181717?style=flat-square&amp;logo=c&amp;logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/C%2B%2B-181717?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
 </p>
@@ -52,6 +49,7 @@
   <img src="https://img.shields.io/badge/NumPy-181717?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Pandas-181717?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/scikit--learn-181717?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn" />
+  <img src="https://shields.io" alt="MLflow" />
   <img src="https://img.shields.io/badge/Matplotlib-181717?style=flat-square" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/Seaborn-181717?style=flat-square" alt="Seaborn" />
 </p>
@@ -81,8 +79,8 @@
 ## GitHub
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=st0rmeed&amp;show_icons=true&amp;hide_title=true&amp;hide_border=true&amp;theme=transparent&amp;rank_icon=github" alt="Статистика GitHub" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=st0rmeed&amp;layout=compact&amp;hide_border=true&amp;theme=transparent" alt="Часто используемые языки" />
+  <img height="155" src="https://vercel.app" alt="Статистика GitHub" />
+  <img height="155" src="https://vercel.app" alt="Часто используемые языки" />
 </p>
 
 <p align="center">
